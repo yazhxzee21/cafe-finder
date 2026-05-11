@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cafe Finder ☕</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- HammerJS -->
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <h1>Nearby Cafes ☕</h1>
+
+  <div class="buttons">
+    <button onclick="getLocation()">Find Cafes</button>
+    <button onclick="showSaved()">Show Saved 💖</button>
+  </div>
+
+  <div class="cards"></div>
+
+  <script src="script.js"></script>
+
+  <div id="map" style="height:400px; width:80%; margin:20px auto;"></div>
+</body>
+</html>
